@@ -3,7 +3,19 @@ return {
   'nvim-lualine/lualine.nvim',
   config = function()
     local lualine = require 'lualine'
-    local palette = dofile(vim.fn.stdpath 'config' .. '/colors/qa-evergreen.lua')
+    -- Keep in sync with colors/qa-evergreen.lua
+    local palette = {
+      bg_alt = '#0D1A1B',
+      fg = '#F2F5F1',
+      sand = '#E5C48D',
+      cyan = '#8DC2D0',
+      emerald = '#7AD3AA',
+      amber = '#E6B87A',
+      sage = '#A7D8BD',
+      mint_bright = '#8CE0B5',
+      sky = '#86B8D4',
+      coral = '#E07A75',
+    }
 
     local colors = {
       bg = palette.bg_alt,
