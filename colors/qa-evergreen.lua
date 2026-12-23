@@ -367,3 +367,5 @@ vim.g.terminal_color_12 = p.sky
 vim.g.terminal_color_13 = p.emerald
 vim.g.terminal_color_14 = p.cyan
 vim.g.terminal_color_15 = p.fg
+
+return p

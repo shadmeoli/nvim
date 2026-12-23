@@ -1,22 +1,21 @@
 -- File: lua/custom/plugins/lualine.lua
 return {
   'nvim-lualine/lualine.nvim',
-  dependencies = { 'nvim-tree/nvim-web-devicons', 'catppuccin' },
   config = function()
     local lualine = require 'lualine'
-    local palette = require('catppuccin.palettes').get_palette 'mocha'
+    local palette = dofile(vim.fn.stdpath 'config' .. '/colors/qa-evergreen.lua')
 
     local colors = {
-      bg = palette.mantle,
-      fg = palette.text,
-      yellow = palette.yellow,
-      cyan = palette.teal,
-      green = palette.green,
-      orange = palette.peach,
-      violet = palette.mauve,
-      magenta = palette.pink,
-      blue = palette.blue,
-      red = palette.red,
+      bg = palette.bg_alt,
+      fg = palette.fg,
+      yellow = palette.sand,
+      cyan = palette.cyan,
+      green = palette.emerald,
+      orange = palette.amber,
+      violet = palette.sage,
+      magenta = palette.mint_bright,
+      blue = palette.sky,
+      red = palette.coral,
     }
 
     local conditions = {
